@@ -1,0 +1,19 @@
+# 编译产物
+build/
+
+# 用户运行数据
+data/
+
+# 临时测试文件
+.shots/
+web/_probe*.html
+web/_shot.html
+web/_verify.html
+web/_regress.html
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/
